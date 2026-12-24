@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi all, I'm SpokaneMendoza
 
-<!--
-**SpokaneMendoza/SpokaneMendoza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer who enjoys kernel hacking and fermentation
 
-Here are some ideas to get you started:
+- Rust & Linux
+- TypeScript, React & Node.js
+- Dart
+- Python & SQL
+- Java & Kotlin
+- Scala
+- 🗣️ Learning Polish & Russian
+- 📍 Based in Minneapolis United States
+- 🌱 Learning Japanese and Arabic
+- 🔭 Currently building a weekend experiment
+- 📚 Learning Ruby and OCaml
+- 🔨 Building a notes app
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for reading — feel free to look around._
